@@ -560,7 +560,7 @@
       "type": "SideStory",
       "releaseOrder": 9,
       "role": "core-finale",
-      "summary": "颉与望的旧史被揭开；重岳打开一瞬，望杀死旧岁神识并成为新岁。",
+      "summary": "众人查明颉当年为何入陵。决战中，重岳击中岁躯，望趁机杀死旧岁的神识，接管了它的躯体。",
       "characters": [
         "chongyue",
         "wang",
@@ -657,10 +657,10 @@
     },
     {
       "id": "wang-proposes-replacement",
-      "period": "962年前后",
+      "period": "962年",
       "sortKey": 962,
       "title": "望提出取岁而代之",
-      "summary": "望向真龙提出杀死岁之神识、由自己继承躯体的方案。",
+      "summary": "望向真龙提出，只杀死岁的神识，再由自己接管它的躯体，或许能保住家人。",
       "evidence": "text",
       "characters": [
         "wang"
@@ -792,7 +792,7 @@
       "period": "1102年",
       "sortKey": 1700,
       "title": "旧岁神识死亡，望成为新岁",
-      "summary": "重岳打开一瞬，望杀死旧岁神识并继承躯体，随后封存不反及源石风险。",
+      "summary": "重岳击中岁躯，望趁机杀死旧岁的神识，接管了它的躯体。随后他让睚把「不反」封进岁躯，由自己承受源石带来的痛苦。",
       "evidence": "text",
       "characters": [
         "chongyue",
