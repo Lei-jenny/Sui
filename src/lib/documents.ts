@@ -3,15 +3,14 @@ import { join } from "node:path";
 import { cache } from "react";
 import { documents } from "@/lib/data";
 
-type DocumentId = "sui-dossier" | "sui-prequel-guide" | "zuo-le-story-bible";
-
 const routes: Record<string, string> = {
   "01-story-overview.md": "/archive",
   "02-chapter-guide.md": "/guide",
   "03-zuo-le-story-bible.md": "/writing/zuo-le",
+  "04-character-dossiers.md": "/archive/characters",
 };
 
-export const readDocument = cache(async (id: DocumentId) => {
+export const readDocument = cache(async (id: string) => {
   const entry = documents.find((item) => item.id === id);
   if (!entry) throw new Error(`Unknown archive document: ${id}`);
   return (await readFile(join(process.cwd(), "content", entry.path), "utf8"))
@@ -39,7 +38,9 @@ export function documentSection(markdown: string, key: string, byTitle = false) 
   const end = lines.findIndex((line, index) =>
     index > start && new RegExp(`^#{1,${depth}} `).test(line),
   );
-  return lines.slice(start + 1, end === -1 ? undefined : end).join("\n").trim();
+  const body = lines.slice(start + 1, end === -1 ? undefined : end).join("\n").trim();
+  const references = lines.filter((line) => /^\[[\w-]+\]:\s+https?:\/\//.test(line));
+  return [body, ...references.filter((reference) => !body.includes(reference))].join("\n\n");
 }
 
 export function documentOutline(markdown: string) {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-10-08",
+  "updatedAt": "2026-12-07",
   "language": "zh-CN",
   "title": "明日方舟「岁家」剧情全整理",
   "canonicalDocument": "01-story-overview.md",
@@ -16,7 +16,14 @@
       "title": "岁家前文逐节点剧情指南",
       "path": "02-chapter-guide.md",
       "role": "chapter-guide",
-      "coversWorkIds": ["honglu", "who-is-real", "invitation-to-wine", "where-vernal-winds", "here-a-people-sows", "delicious-on-terra"]
+      "coversWorkIds": [
+        "honglu",
+        "who-is-real",
+        "invitation-to-wine",
+        "where-vernal-winds",
+        "here-a-people-sows",
+        "delicious-on-terra"
+      ]
     },
     {
       "id": "zuo-le-story-bible",
@@ -24,6 +31,13 @@
       "path": "03-zuo-le-story-bible.md",
       "role": "character-and-writing-bible",
       "characterId": "zuo-le"
+    },
+    {
+      "id": "sui-character-dossiers",
+      "title": "明日方舟岁家：其余十人剧情档案",
+      "path": "04-character-dossiers.md",
+      "role": "character-dossiers",
+      "reviewedAt": "2026-12-07"
     }
   ],
   "scope": {
@@ -62,112 +76,306 @@
     {
       "id": "chongyue",
       "name": "重岳",
-      "aliases": ["朔", "大哥", "长兄"],
+      "aliases": [
+        "朔",
+        "大哥",
+        "长兄"
+      ],
       "order": 1,
-      "domain": ["武", "自我重建"],
+      "domain": [
+        "武",
+        "自我重建"
+      ],
       "playable": true,
       "statusAfterFinale": "离开岁陵，寻找望留在陵外的一步闲棋",
-      "focus": true
+      "focus": true,
+      "profile": {
+        "documentId": "sui-dossier",
+        "anchor": "character-chongyue",
+        "sourceIds": [
+          "src-where-vernal-winds",
+          "src-ta10",
+          "src-ta11",
+          "src-ta-st2"
+        ]
+      }
     },
     {
       "id": "wang",
       "name": "望",
-      "aliases": ["二哥", "黑酒盏棋手", "新岁"],
+      "aliases": [
+        "二哥",
+        "黑酒盏棋手",
+        "新岁"
+      ],
       "order": 2,
-      "domain": ["棋", "谋算", "可能性"],
+      "domain": [
+        "棋",
+        "谋算",
+        "可能性"
+      ],
       "playable": true,
-      "statusAfterFinale": "杀死旧岁神识并继承岁躯，封存不反与源石风险后沉睡",
-      "focus": true
+      "statusAfterFinale": "《辞岁行》结局在岁躯中沉睡；后出的干员资料写他在罗德岛活动，两种状态的关系未定",
+      "focus": true,
+      "profile": {
+        "documentId": "sui-dossier",
+        "anchor": "character-wang",
+        "sourceIds": [
+          "src-ta11",
+          "src-ta-st2",
+          "src-wang",
+          "src-wang-record"
+        ]
+      }
     },
     {
       "id": "ling",
       "name": "令",
-      "aliases": ["大姐"],
+      "aliases": [
+        "大姐"
+      ],
       "order": 3,
-      "domain": ["诗", "梦", "逍遥"],
+      "domain": [
+        "诗",
+        "梦",
+        "逍遥"
+      ],
       "playable": true,
-      "statusAfterFinale": "存活"
+      "statusAfterFinale": "与均织梦助望；尾声在余味居赴席",
+      "profile": {
+        "documentId": "sui-character-dossiers",
+        "anchor": "character-ling",
+        "sourceIds": [
+          "src-iw9-end",
+          "src-ta4-end",
+          "src-ta10",
+          "src-ta-st2"
+        ]
+      }
     },
     {
       "id": "jun",
       "name": "均",
-      "aliases": ["二姐"],
+      "aliases": [
+        "二姐"
+      ],
       "order": 4,
-      "domain": ["律", "裁断", "规则"],
+      "domain": [
+        "律",
+        "裁断",
+        "规则"
+      ],
       "playable": false,
-      "statusAfterFinale": "存活"
+      "statusAfterFinale": "与令织梦助望；尾声以为带来睡着的夕，那道身影随即化墨",
+      "profile": {
+        "documentId": "sui-character-dossiers",
+        "anchor": "character-jun",
+        "sourceIds": [
+          "src-ta7-end",
+          "src-ta8-end",
+          "src-ta10",
+          "src-ta-st2"
+        ]
+      }
     },
     {
       "id": "jie",
       "name": "颉",
-      "aliases": ["岁五"],
+      "aliases": [
+        "岁五",
+        "吉页",
+        "三姐"
+      ],
       "order": 5,
-      "domain": ["文字", "历史", "记忆"],
+      "domain": [
+        "文字",
+        "历史",
+        "记忆"
+      ],
       "playable": false,
-      "statusAfterFinale": "留有一缕生机或痕迹，完整人格及复生状态未定"
+      "statusAfterFinale": "有从岁兽残识带回的生机；与旧日颉是否同一、完整复生与否未定",
+      "profile": {
+        "documentId": "sui-character-dossiers",
+        "anchor": "character-jie",
+        "sourceIds": [
+          "src-garden-gallery",
+          "src-ta7-end",
+          "src-ta8-end",
+          "src-ta-st2",
+          "src-wang-record"
+        ]
+      }
     },
     {
       "id": "shu",
       "name": "黍",
-      "aliases": [],
+      "aliases": [
+        "四姐"
+      ],
       "order": 6,
-      "domain": ["土地", "农事", "四时"],
+      "domain": [
+        "土地",
+        "农事",
+        "四时"
+      ],
       "playable": true,
-      "statusAfterFinale": "存活"
+      "statusAfterFinale": "参与外围协防；尾声要求绩歇业一年并偿还能清偿的欠账",
+      "profile": {
+        "documentId": "sui-character-dossiers",
+        "anchor": "character-shu",
+        "sourceIds": [
+          "src-here-a-people-sows",
+          "src-or9-end",
+          "src-ta10",
+          "src-ta-st2"
+        ]
+      }
     },
     {
       "id": "ji",
       "name": "绩",
-      "aliases": ["三哥"],
+      "aliases": [
+        "三哥"
+      ],
       "order": 7,
-      "domain": ["商贸", "资源", "契约"],
+      "domain": [
+        "商贸",
+        "资源",
+        "契约"
+      ],
       "playable": false,
-      "statusAfterFinale": "存活"
+      "statusAfterFinale": "被望劝离岁陵后帮助易护镇；尾声到余味居接受黍的偿债要求",
+      "profile": {
+        "documentId": "sui-character-dossiers",
+        "anchor": "character-ji",
+        "sourceIds": [
+          "src-hs6-beg",
+          "src-or7-beg",
+          "src-or9-end",
+          "src-ta10",
+          "src-ta-st2"
+        ]
+      }
     },
     {
       "id": "yi",
       "name": "易",
       "aliases": [],
       "order": 8,
-      "domain": ["营造", "界园", "收藏"],
+      "domain": [
+        "营造",
+        "界园",
+        "收藏"
+      ],
       "playable": false,
-      "statusAfterFinale": "存活"
+      "statusAfterFinale": "和绩护卫邙山镇并镇岁；尾声从界园与绩一同赴席",
+      "profile": {
+        "documentId": "sui-character-dossiers",
+        "anchor": "character-yi",
+        "sourceIds": [
+          "src-fm7",
+          "src-ta10",
+          "src-ta-st2",
+          "src-wang"
+        ]
+      }
     },
     {
       "id": "nian",
       "name": "年",
-      "aliases": ["老九"],
+      "aliases": [
+        "老九"
+      ],
       "order": 9,
-      "domain": ["锻造", "造物"],
+      "domain": [
+        "锻造",
+        "造物"
+      ],
       "playable": true,
-      "statusAfterFinale": "存活"
+      "statusAfterFinale": "以玄极巨兵支援外围；尾声请风絮给方带东西",
+      "profile": {
+        "documentId": "sui-character-dossiers",
+        "anchor": "character-nian",
+        "sourceIds": [
+          "src-honglu",
+          "src-who-is-real",
+          "src-ta10",
+          "src-ta-st2"
+        ]
+      }
     },
     {
       "id": "fang",
       "name": "方",
-      "aliases": ["老十"],
+      "aliases": [
+        "老十"
+      ],
       "order": 10,
-      "domain": ["医治"],
+      "domain": [
+        "医治"
+      ],
       "playable": false,
-      "statusAfterFinale": "存活"
+      "statusAfterFinale": "在边境劝阻受伤巨兽，托风絮送戥秤；尾声暂留炎国照料病患",
+      "profile": {
+        "documentId": "sui-character-dossiers",
+        "anchor": "character-fang",
+        "sourceIds": [
+          "src-garden-gallery",
+          "src-ta10",
+          "src-ta-st2",
+          "src-wang"
+        ]
+      }
     },
     {
       "id": "dusk",
       "name": "夕",
-      "aliases": ["幺妹"],
+      "aliases": [
+        "幺妹"
+      ],
       "order": 11,
-      "domain": ["绘画", "画境"],
+      "domain": [
+        "绘画",
+        "画境"
+      ],
       "playable": true,
-      "statusAfterFinale": "存活"
+      "statusAfterFinale": "参与外围协防；尾声未见本人入席，留便符称除非望回来否则勿叫醒",
+      "profile": {
+        "documentId": "sui-character-dossiers",
+        "anchor": "character-dusk",
+        "sourceIds": [
+          "src-who-is-real",
+          "src-ta10",
+          "src-ta11",
+          "src-ta-st2"
+        ]
+      }
     },
     {
       "id": "yu",
       "name": "余",
-      "aliases": ["幺弟"],
+      "aliases": [
+        "幺弟",
+        "小大厨"
+      ],
       "order": 12,
-      "domain": ["饮食", "灶火", "人间烟火"],
+      "domain": [
+        "饮食",
+        "灶火",
+        "人间烟火"
+      ],
       "playable": true,
-      "statusAfterFinale": "存活"
+      "statusAfterFinale": "与家人守住外围；尾声在余味居做团圆饭，仍盼全家同桌",
+      "profile": {
+        "documentId": "sui-character-dossiers",
+        "anchor": "character-yu",
+        "sourceIds": [
+          "src-or3-end",
+          "src-or9-end",
+          "src-ta10",
+          "src-ta-st2"
+        ]
+      }
     }
   ],
   "works": [
@@ -178,9 +386,16 @@
       "releaseOrder": 1,
       "role": "core",
       "summary": "年用贺岁片隐晦表达本体、手足和自身来历，投下岁家谜面。",
-      "characters": ["nian"],
-      "revelations": ["年并非普通人", "存在更庞大的本体与分散的手足"],
-      "sourceIds": ["src-honglu"]
+      "characters": [
+        "nian"
+      ],
+      "revelations": [
+        "年并非普通人",
+        "存在更庞大的本体与分散的手足"
+      ],
+      "sourceIds": [
+        "src-honglu"
+      ]
     },
     {
       "id": "who-is-real",
@@ -189,9 +404,17 @@
       "releaseOrder": 2,
       "role": "core",
       "summary": "年找到躲入画境的夕，明确岁苏醒可能使十二人的独立人格消失。",
-      "characters": ["nian", "dusk"],
-      "revelations": ["十二人面对共同存续危机", "岁家内部立场不同"],
-      "sourceIds": ["src-who-is-real"]
+      "characters": [
+        "nian",
+        "dusk"
+      ],
+      "revelations": [
+        "十二人面对共同存续危机",
+        "岁家内部立场不同"
+      ],
+      "sourceIds": [
+        "src-who-is-real"
+      ]
     },
     {
       "id": "invitation-to-wine",
@@ -200,14 +423,21 @@
       "releaseOrder": 3,
       "role": "core",
       "summary": "黑酒盏中的二哥落下一百八十一枚黑子，岁相出现，太傅以白棋回应。",
-      "characters": ["nian", "dusk", "ling", "wang"],
+      "characters": [
+        "nian",
+        "dusk",
+        "ling",
+        "wang"
+      ],
       "identityNotes": [
         {
           "claim": "二哥和黑酒盏棋手为望",
           "evidence": "retcon-confirmed"
         }
       ],
-      "sourceIds": ["src-invitation-to-wine"]
+      "sourceIds": [
+        "src-invitation-to-wine"
+      ]
     },
     {
       "id": "where-vernal-winds",
@@ -216,9 +446,18 @@
       "releaseOrder": 4,
       "role": "core",
       "summary": "重岳以人的武守住玉门，处理与朔之旧我的关系，并结束百年任期。",
-      "characters": ["chongyue", "ling", "wang"],
-      "revelations": ["重岳就是岁家长兄朔", "重岳主动割舍旧日巨兽权能"],
-      "sourceIds": ["src-where-vernal-winds"]
+      "characters": [
+        "chongyue",
+        "ling",
+        "wang"
+      ],
+      "revelations": [
+        "重岳就是岁家长兄朔",
+        "重岳主动割舍旧日巨兽权能"
+      ],
+      "sourceIds": [
+        "src-where-vernal-winds"
+      ]
     },
     {
       "id": "here-a-people-sows",
@@ -227,8 +466,16 @@
       "releaseOrder": 5,
       "role": "core",
       "summary": "黍与大荒众人守住土地，证明代理人的力量可扎根于人间实践。",
-      "characters": ["shu", "wang", "ji", "nian", "dusk"],
-      "sourceIds": ["src-here-a-people-sows"]
+      "characters": [
+        "shu",
+        "wang",
+        "ji",
+        "nian",
+        "dusk"
+      ],
+      "sourceIds": [
+        "src-here-a-people-sows"
+      ]
     },
     {
       "id": "delicious-on-terra",
@@ -236,9 +483,20 @@
       "type": "SideStory",
       "releaseOrder": 6,
       "role": "core",
-      "summary": "余将力量交给百灶烟火，真龙开启岁陵，望拒绝绩同行并独自入陵。",
-      "characters": ["yu", "wang", "ji"],
-      "sourceIds": ["src-delicious-on-terra"]
+      "summary": "余在古寺将以力量与百年烟火熬成的汤给望；真龙开启岁陵，望取剑后拒绝绩同行。",
+      "characters": [
+        "yu",
+        "wang",
+        "ji",
+        "ling",
+        "nian",
+        "dusk"
+      ],
+      "sourceIds": [
+        "src-delicious-on-terra",
+        "src-or7-beg",
+        "src-or9-end"
+      ]
     },
     {
       "id": "garden-of-grotesqueries",
@@ -247,10 +505,32 @@
       "releaseOrder": 7,
       "role": "core-context",
       "summary": "通过现实界园、岁兽残识与五种互斥结局，展示望终局计划的可能性模型。",
-      "characters": ["chongyue", "wang", "ling", "jun", "jie", "shu", "ji", "yi", "nian", "fang", "dusk", "yu"],
+      "characters": [
+        "chongyue",
+        "wang",
+        "ling",
+        "jun",
+        "jie",
+        "shu",
+        "ji",
+        "yi",
+        "nian",
+        "fang",
+        "dusk",
+        "yu"
+      ],
       "canonWarning": "人物信息和机制解释可采信；具体胜负、死亡、复活与改写历史结果不可全部写入主世界年表。",
-      "endings": ["依律镇抚", "长卷留痕", "黑白入玄", "无中生有", "落子无悔"],
-      "sourceIds": ["src-garden", "src-garden-gallery"]
+      "endings": [
+        "依律镇抚",
+        "长卷留痕",
+        "黑白入玄",
+        "无中生有",
+        "落子无悔"
+      ],
+      "sourceIds": [
+        "src-garden",
+        "src-garden-gallery"
+      ]
     },
     {
       "id": "a-new-year",
@@ -259,8 +539,26 @@
       "releaseOrder": 8,
       "role": "core-finale",
       "summary": "颉与望的旧史被揭开；重岳打开一瞬，望杀死旧岁神识并成为新岁。",
-      "characters": ["chongyue", "wang", "ling", "jun", "jie", "shu", "ji", "yi", "nian", "fang", "dusk", "yu"],
-      "sourceIds": ["src-a-new-year", "src-ta10", "src-ta11", "src-ta-st2"]
+      "characters": [
+        "chongyue",
+        "wang",
+        "ling",
+        "jun",
+        "jie",
+        "shu",
+        "ji",
+        "yi",
+        "nian",
+        "fang",
+        "dusk",
+        "yu"
+      ],
+      "sourceIds": [
+        "src-a-new-year",
+        "src-ta10",
+        "src-ta11",
+        "src-ta-st2"
+      ]
     },
     {
       "id": "a-collection-of-reflections",
@@ -269,7 +567,13 @@
       "releaseOrder": 9,
       "role": "supplementary",
       "summary": "以炎国异闻补充岁家、玉门旧人及望留下的棋局。",
-      "sourceIds": ["src-reflections"]
+      "characters": [
+        "yi"
+      ],
+      "sourceIds": [
+        "src-reflections",
+        "src-fm7"
+      ]
     }
   ],
   "timeline": [
@@ -289,7 +593,20 @@
       "title": "十二人各自成为人",
       "summary": "十二人分别进入武、诗、律、史、农、商、工、铸、医、画、食等道路，形成独立人格。",
       "evidence": "text",
-      "characters": ["chongyue", "wang", "ling", "jun", "jie", "shu", "ji", "yi", "nian", "fang", "dusk", "yu"]
+      "characters": [
+        "chongyue",
+        "wang",
+        "ling",
+        "jun",
+        "jie",
+        "shu",
+        "ji",
+        "yi",
+        "nian",
+        "fang",
+        "dusk",
+        "yu"
+      ]
     },
     {
       "id": "jie-writes-history",
@@ -298,7 +615,9 @@
       "title": "颉参与修史",
       "summary": "颉坚持保留真实伤亡，书刀成为修正错误与保存记忆的象征。",
       "evidence": "text",
-      "characters": ["jie"],
+      "characters": [
+        "jie"
+      ],
       "workId": "a-new-year"
     },
     {
@@ -308,7 +627,10 @@
       "title": "望第一次进入岁兽残识",
       "summary": "望私放矩兽，借令之梦进入岁兽残识，主动试探岁。",
       "evidence": "text",
-      "characters": ["wang", "ling"],
+      "characters": [
+        "wang",
+        "ling"
+      ],
       "workId": "a-new-year"
     },
     {
@@ -318,7 +640,9 @@
       "title": "望提出取岁而代之",
       "summary": "望向真龙提出杀死岁之神识、由自己继承躯体的方案。",
       "evidence": "text",
-      "characters": ["wang"],
+      "characters": [
+        "wang"
+      ],
       "workId": "a-new-year"
     },
     {
@@ -328,7 +652,9 @@
       "title": "颉与椿共事",
       "summary": "颉继续修史，司岁台对其不断增长的文字权能日益警惕。",
       "evidence": "text",
-      "characters": ["jie"],
+      "characters": [
+        "jie"
+      ],
       "workId": "a-new-year"
     },
     {
@@ -338,7 +664,11 @@
       "title": "颉代望入陵",
       "summary": "岁制造白望，椿推动替代方案；颉抹去望的名字并代其承受岁的攻击。",
       "evidence": "text",
-      "characters": ["wang", "jie", "jun"],
+      "characters": [
+        "wang",
+        "jie",
+        "jun"
+      ],
       "workId": "a-new-year"
     },
     {
@@ -348,7 +678,9 @@
       "title": "望布置百年终局",
       "summary": "望拆分力量、落下一百八十一枚黑子，并研究残识与人间锚点。",
       "evidence": "retcon-confirmed",
-      "characters": ["wang"]
+      "characters": [
+        "wang"
+      ]
     },
     {
       "id": "nian-arrives-rhodes",
@@ -357,7 +689,9 @@
       "title": "年在罗德岛拍摄贺岁片",
       "summary": "年以电影隐晦表达岁与手足问题。",
       "evidence": "text",
-      "characters": ["nian"],
+      "characters": [
+        "nian"
+      ],
       "workId": "honglu"
     },
     {
@@ -367,7 +701,10 @@
       "title": "年找到夕",
       "summary": "岁复苏带来的存续危机被明确，夕离开画境。",
       "evidence": "text",
-      "characters": ["nian", "dusk"],
+      "characters": [
+        "nian",
+        "dusk"
+      ],
       "workId": "who-is-real"
     },
     {
@@ -377,7 +714,12 @@
       "title": "黑白棋局展开",
       "summary": "二哥的黑子引出岁相，令将其击散，太傅落下白子。",
       "evidence": "retcon-confirmed",
-      "characters": ["wang", "ling", "nian", "dusk"],
+      "characters": [
+        "wang",
+        "ling",
+        "nian",
+        "dusk"
+      ],
       "workId": "invitation-to-wine"
     },
     {
@@ -387,7 +729,9 @@
       "title": "重岳结束玉门任期",
       "summary": "重岳以人的武击败睚、封存古剑，并前往罗德岛。",
       "evidence": "text",
-      "characters": ["chongyue"],
+      "characters": [
+        "chongyue"
+      ],
       "workId": "where-vernal-winds"
     },
     {
@@ -397,7 +741,11 @@
       "title": "黍把力量扎入土地",
       "summary": "黍与大荒众人保住土地，证明权能可以进入人间实践。",
       "evidence": "retcon-confirmed",
-      "characters": ["shu", "wang", "ji"],
+      "characters": [
+        "shu",
+        "wang",
+        "ji"
+      ],
       "workId": "here-a-people-sows"
     },
     {
@@ -405,10 +753,17 @@
       "period": "相见欢",
       "sortKey": 1600,
       "title": "望独自进入岁陵",
-      "summary": "余将力量交给百灶烟火，真龙开启岁陵，望拒绝绩同行。",
+      "summary": "余在古寺送汤，真龙开启岁陵，绩在陵前把剑交给望；望拒绝绩同行。",
       "evidence": "text",
-      "characters": ["yu", "wang", "ji"],
-      "workId": "delicious-on-terra"
+      "characters": [
+        "yu",
+        "wang",
+        "ji"
+      ],
+      "workId": "delicious-on-terra",
+      "sourceIds": [
+        "src-or9-end"
+      ]
     },
     {
       "id": "old-sui-dies",
@@ -417,7 +772,10 @@
       "title": "旧岁神识死亡，望成为新岁",
       "summary": "重岳打开一瞬，望杀死旧岁神识并继承躯体，随后封存不反及源石风险。",
       "evidence": "text",
-      "characters": ["chongyue", "wang"],
+      "characters": [
+        "chongyue",
+        "wang"
+      ],
       "workId": "a-new-year"
     },
     {
@@ -427,7 +785,11 @@
       "title": "史不失书",
       "summary": "陈昭芊继续修史，重岳寻找望的闲棋；颉与尾声少年的身份状态仍未确定。",
       "evidence": "text",
-      "characters": ["chongyue", "wang", "jie"],
+      "characters": [
+        "chongyue",
+        "wang",
+        "jie"
+      ],
       "workId": "a-new-year"
     }
   ],
@@ -467,15 +829,33 @@
         }
       ],
       "relationships": [
-        {"target": "左宣辽", "type": "父子、军政责任与尚未完成的对话"},
-        {"target": "太傅", "type": "可信上级，但不再是停止思考的理由"},
-        {"target": "监正椿", "type": "司岁台历史责任与辞职后的权威真空"},
-        {"target": "太尉", "type": "国家安全逻辑的极端考题"},
-        {"target": "莫佚", "type": "从身份怀疑走向基于行动的有限信任"},
-        {"target": "岁家", "type": "监管对象、合作者与应被承认为人的独立主体"}
+        {
+          "target": "左宣辽",
+          "type": "父子、军政责任与尚未完成的对话"
+        },
+        {
+          "target": "太傅",
+          "type": "可信上级，但不再是停止思考的理由"
+        },
+        {
+          "target": "监正椿",
+          "type": "司岁台历史责任与辞职后的权威真空"
+        },
+        {
+          "target": "太尉",
+          "type": "国家安全逻辑的极端考题"
+        },
+        {
+          "target": "莫佚",
+          "type": "从身份怀疑走向基于行动的有限信任"
+        },
+        {
+          "target": "岁家",
+          "type": "监管对象、合作者与应被承认为人的独立主体"
+        }
       ],
       "canonWarnings": [
-        "左乐母亲的姓名和职业未明，不能确认她是景教授",
+        "OR-3 行动后确认景教授是左乐的母亲、任兵部参知；未在该段给出全名",
         "没有证据表明左乐已被指定为监正继承人",
         "左乐没有背叛或离开司岁台",
         "《登临意》中左乐放走的是截云，不是仇白"
@@ -688,6 +1068,66 @@
       "title": "镜中集",
       "url": "https://prts.wiki/w/镜中集",
       "type": "vignette"
+    },
+    {
+      "id": "src-iw9-end",
+      "title": "IW-9 岁相／行动后",
+      "url": "https://prts.wiki/w/IW-9_岁相/END",
+      "type": "story-node"
+    },
+    {
+      "id": "src-hs6-beg",
+      "title": "HS-6 卷赤霞／行动前",
+      "url": "https://prts.wiki/w/HS-6_卷赤霞/BEG",
+      "type": "story-node"
+    },
+    {
+      "id": "src-or3-end",
+      "title": "OR-3 油泼扯面／行动后",
+      "url": "https://prts.wiki/w/OR-3_油泼扯面/END",
+      "type": "story-node"
+    },
+    {
+      "id": "src-or7-beg",
+      "title": "OR-7 五省盘／行动前",
+      "url": "https://prts.wiki/w/OR-7_五省盘/BEG",
+      "type": "story-node"
+    },
+    {
+      "id": "src-or9-end",
+      "title": "OR-9 长寿面／行动后",
+      "url": "https://prts.wiki/w/OR-9_长寿面/END",
+      "type": "story-node"
+    },
+    {
+      "id": "src-ta4-end",
+      "title": "TA-4 小雪崩／行动后",
+      "url": "https://prts.wiki/w/TA-4_小雪崩/END",
+      "type": "story-node"
+    },
+    {
+      "id": "src-ta7-end",
+      "title": "TA-7 相思断／行动后",
+      "url": "https://prts.wiki/w/TA-7_相思断/END",
+      "type": "story-node"
+    },
+    {
+      "id": "src-ta8-end",
+      "title": "TA-8 金错刀／行动后",
+      "url": "https://prts.wiki/w/TA-8_金错刀/END",
+      "type": "story-node"
+    },
+    {
+      "id": "src-fm7",
+      "title": "FM-ST7 小镇志",
+      "url": "https://prts.wiki/w/FM-ST7_小镇志/NBT",
+      "type": "story-node"
+    },
+    {
+      "id": "src-wang-record",
+      "title": "望／干员密录／1",
+      "url": "https://prts.wiki/w/望/干员密录/1",
+      "type": "operator-record"
     }
   ]
 }

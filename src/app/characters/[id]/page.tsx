@@ -52,9 +52,8 @@ export default async function CharacterPage({ params }: Props) {
     );
   }
 
-  const featured = person.focus
-    ? documentSection(await readDocument("sui-dossier"), `character-${person.id}`)
-    : null;
+  const { documentId, anchor } = person.profile;
+  const featured = documentSection(await readDocument(documentId), anchor);
   const events = timeline.filter((event) => event.characters.includes(person.id));
   const relatedWorks = works.filter((work) => work.characters?.includes(person.id));
   const edges = relationships.filter((edge) => edge.source === person.id || edge.target === person.id);
