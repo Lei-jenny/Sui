@@ -12,7 +12,7 @@ export function Eyebrow({ children }: { children: ReactNode }) {
 export function PageHeader({ code, title, description, back }: {
   code: string;
   title: string;
-  description: string;
+  description?: string;
   back?: { href: string; label: string };
 }) {
   return (
@@ -21,7 +21,7 @@ export function PageHeader({ code, title, description, back }: {
         {back && <Link className="back-link" href={back.href}>← {back.label}</Link>}
         <Eyebrow>{code}</Eyebrow>
         <h1>{title}</h1>
-        <p className="page-intro">{description}</p>
+        {description && <p className="page-intro">{description}</p>}
       </div>
     </header>
   );

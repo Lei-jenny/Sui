@@ -21,6 +21,7 @@
         "who-is-real",
         "invitation-to-wine",
         "where-vernal-winds",
+        "a-death-in-chunfen",
         "here-a-people-sows",
         "delicious-on-terra"
       ]
@@ -96,7 +97,9 @@
           "src-where-vernal-winds",
           "src-ta10",
           "src-ta11",
-          "src-ta-st2"
+          "src-ta-st2",
+          "src-chunfen-dc4",
+          "src-taolu-record"
         ]
       }
     },
@@ -347,7 +350,8 @@
           "src-who-is-real",
           "src-ta10",
           "src-ta11",
-          "src-ta-st2"
+          "src-ta-st2",
+          "src-chunfen-dc5"
         ]
       }
     },
@@ -460,10 +464,28 @@
       ]
     },
     {
+      "id": "a-death-in-chunfen",
+      "title": "春分",
+      "type": "故事集",
+      "releaseOrder": 5,
+      "role": "supplementary",
+      "summary": "仇白在谋善村重新回答为何出剑；嵯峨把夕的画卷里留下的问题带回现实。",
+      "characters": [
+        "chongyue",
+        "dusk"
+      ],
+      "canonWarning": "重岳、夕是跨篇关联，不是在谋善村直接出场。方小石不是岁家第十位方。",
+      "sourceIds": [
+        "src-chunfen",
+        "src-chunfen-dc4",
+        "src-chunfen-dc5"
+      ]
+    },
+    {
       "id": "here-a-people-sows",
       "title": "怀黍离",
       "type": "SideStory",
-      "releaseOrder": 5,
+      "releaseOrder": 6,
       "role": "core",
       "summary": "黍与大荒众人守住土地，证明代理人的力量可扎根于人间实践。",
       "characters": [
@@ -481,7 +503,7 @@
       "id": "delicious-on-terra",
       "title": "相见欢",
       "type": "SideStory",
-      "releaseOrder": 6,
+      "releaseOrder": 7,
       "role": "core",
       "summary": "余在古寺将以力量与百年烟火熬成的汤给望；真龙开启岁陵，望取剑后拒绝绩同行。",
       "characters": [
@@ -502,7 +524,7 @@
       "id": "garden-of-grotesqueries",
       "title": "岁的界园志异",
       "type": "集成战略",
-      "releaseOrder": 7,
+      "releaseOrder": 8,
       "role": "core-context",
       "summary": "通过现实界园、岁兽残识与五种互斥结局，展示望终局计划的可能性模型。",
       "characters": [
@@ -536,7 +558,7 @@
       "id": "a-new-year",
       "title": "辞岁行",
       "type": "SideStory",
-      "releaseOrder": 8,
+      "releaseOrder": 9,
       "role": "core-finale",
       "summary": "颉与望的旧史被揭开；重岳打开一瞬，望杀死旧岁神识并成为新岁。",
       "characters": [
@@ -564,7 +586,7 @@
       "id": "a-collection-of-reflections",
       "title": "镜中集",
       "type": "故事集",
-      "releaseOrder": 9,
+      "releaseOrder": 10,
       "role": "supplementary",
       "summary": "以炎国异闻补充岁家、玉门旧人及望留下的棋局。",
       "characters": [
@@ -1127,6 +1149,30 @@
       "id": "src-wang-record",
       "title": "望／干员密录／1",
       "url": "https://prts.wiki/w/望/干员密录/1",
+      "type": "operator-record"
+    },
+    {
+      "id": "src-chunfen",
+      "title": "春分",
+      "url": "https://prts.wiki/w/春分",
+      "type": "vignette"
+    },
+    {
+      "id": "src-chunfen-dc4",
+      "title": "DC-ST4 出入平安",
+      "url": "https://prts.wiki/w/DC-ST4_出入平安/NBT",
+      "type": "story-node"
+    },
+    {
+      "id": "src-chunfen-dc5",
+      "title": "DC-ST5 无名之辈",
+      "url": "https://prts.wiki/w/DC-ST5_无名之辈/NBT",
+      "type": "story-node"
+    },
+    {
+      "id": "src-taolu-record",
+      "title": "录武官／干员密录／1",
+      "url": "https://prts.wiki/w/录武官/干员密录/1",
       "type": "operator-record"
     }
   ]

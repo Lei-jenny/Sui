@@ -46,6 +46,7 @@ export default async function CharacterPage({ params }: Props) {
             <h2>{person.role}</h2>
             <p>{person.currentStatus}</p>
             <Link className="text-link" href="/writing/zuo-le">左乐专题与续写指南 ↗</Link>
+            <Link className="text-link" href={`/ontology/${person.id}`}>查看人物关联条目 ↗</Link>
           </aside>
         </div>
       </>
@@ -83,6 +84,7 @@ export default async function CharacterPage({ params }: Props) {
           )}
         </div>
         <aside className="home-aside" aria-label="人物档案摘要">
+          <Link className="text-link" href={`/ontology/${person.id}`}>查看人物关联条目 ↗</Link>
           <section className="panel sidebar-panel">
             <h2>身份与现状</h2>
             <dl className="fact-list">

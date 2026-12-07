@@ -19,6 +19,9 @@
 
 # production
 /build
+/content/ontology.generated.json
+/content/archive-search.generated.json
+/public/ontology.jsonld
 
 # misc
 .DS_Store

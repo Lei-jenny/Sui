@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Search } from "lucide-react";
 import { updatedAt } from "@/lib/data";
 import "./globals.css";
 
@@ -9,12 +10,10 @@ export const metadata: Metadata = {
 };
 
 const navigation = [
-  { href: "/timeline", label: "时间线" },
   { href: "/stories", label: "作品" },
   { href: "/characters", label: "人物" },
-  { href: "/relationships", label: "关系" },
-  { href: "/questions", label: "悬案" },
-  { href: "/writing/zuo-le", label: "左乐专题" },
+  { href: "/timeline", label: "时间线" },
+  { href: "/ontology", label: "知识索引" },
 ];
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
@@ -30,6 +29,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             </Link>
             <nav aria-label="主导航" className="site-nav">
               {navigation.map(({ href, label }) => <Link key={href} href={href}>{label}</Link>)}
+              <Link href="/search" className="site-search-link"><Search size={16} aria-hidden="true" />站内搜索</Link>
             </nav>
           </div>
         </header>
@@ -44,6 +44,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               <Link href="/archive">全档案</Link>
               <Link href="/guide">逐节点指南</Link>
               <Link href="/archive#sources">来源索引</Link>
+              <Link href="/relationships">人物关系</Link>
+              <Link href="/questions">未解悬案</Link>
+              <Link href="/writing/zuo-le">左乐专题</Link>
             </nav>
           </div>
         </footer>

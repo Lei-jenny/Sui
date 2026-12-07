@@ -6,17 +6,24 @@
     "node": "22.x"
   },
   "scripts": {
+    "predev": "npm run ontology:build",
     "dev": "next dev",
+    "prebuild": "npm run ontology:build",
     "build": "next build",
     "start": "next start",
+    "ontology:build": "node scripts/build-ontology.mjs",
+    "ontology:check": "node --experimental-strip-types --disable-warning=ExperimentalWarning --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test scripts/ontology.test.mjs scripts/ontology-search.test.mjs scripts/archive-search.test.mjs",
     "lint": "eslint"
   },
   "dependencies": {
+    "lucide-react": "^1.88.0",
     "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "react-markdown": "10.1.0",
-    "remark-gfm": "4.0.1"
+    "remark-gfm": "4.0.1",
+    "remark-parse": "^11.0.0",
+    "unified": "^11.0.5"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "4.3.3",

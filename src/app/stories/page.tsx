@@ -10,7 +10,7 @@ export default function StoriesPage() {
     <>
       <PageHeader code="02 / RELEASE ORDER" title="作品索引" description="按发布顺序阅读岁家主干及补充作品。单篇档案收录剧透、叙事边界和可核对来源。" />
       <div className="site-container page-content">
-        <p className="page-note">想逐关回看前六部？<Link className="text-link" href="/guide">打开逐节点指南 ↗</Link></p>
+        <p className="page-note"><Link className="text-link" href="/guide">主干前作逐节点指南 ↗</Link> · <Link className="text-link" href="/guide/#a-death-in-chunfen">《春分》逐篇指南 ↗</Link></p>
         <WorkList items={works} />
       </div>
     </>

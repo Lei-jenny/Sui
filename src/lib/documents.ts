@@ -2,13 +2,9 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { cache } from "react";
 import { documents } from "@/lib/data";
+import archiveRoutes from "./archive-routes.json";
 
-const routes: Record<string, string> = {
-  "01-story-overview.md": "/archive",
-  "02-chapter-guide.md": "/guide",
-  "03-zuo-le-story-bible.md": "/writing/zuo-le",
-  "04-character-dossiers.md": "/archive/characters",
-};
+const routes: Record<string, string> = archiveRoutes;
 
 export const readDocument = cache(async (id: string) => {
   const entry = documents.find((item) => item.id === id);
@@ -31,7 +27,7 @@ export function documentSection(markdown: string, key: string, byTitle = false) 
   const lines = markdown.split("\n");
   const start = lines.findIndex((line) => {
     const heading = /^(#{2,6}) (.*)$/.exec(line);
-    return heading && (byTitle ? heading[2] === key : heading[2].endsWith(`{#${key}}`));
+    return heading && (byTitle ? heading[2].replace(/ \{#[\w-]+\}$/, "") === key : heading[2].endsWith(`{#${key}}`));
   });
   if (start < 0) throw new Error(`Missing archive section: ${key}`);
   const depth = lines[start].indexOf(" ");

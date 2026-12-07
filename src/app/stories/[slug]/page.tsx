@@ -56,6 +56,7 @@ export default async function StoryPage({ params }: Props) {
           )}
         </div>
         <aside className="home-aside" aria-label="作品资料">
+          <Link className="text-link" href={`/ontology/${work.id}`}>查看作品关联条目 ↗</Link>
           {!!work.characters?.length && <div className="panel sidebar-panel"><h2>相关人物</h2><PersonLinks ids={work.characters} /></div>}
           {(!!work.revelations?.length || !!work.identityNotes?.length) && (
             <div className="panel sidebar-panel">
